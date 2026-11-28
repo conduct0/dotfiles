@@ -11,6 +11,7 @@ swaync = "$XDG_CONFIG_HOME/swaync"
 nvim = "$XDG_CONFIG_HOME/nvim"
 tmux = "$XDG_CONFIG_HOME/tmux"
 waybar = "$XDG_CONFIG_HOME/waybar"
+rofi = "$XDG_CONFIG_HOME/rofi"
 zsh = "$XDG_CONFIG_HOME/zsh"
 # Override that disables the nm-applet tray icon (see sway/config)
 "autostart/nm-applet.desktop" = "$XDG_CONFIG_HOME/autostart/nm-applet.desktop"

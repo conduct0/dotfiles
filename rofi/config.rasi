@@ -1,0 +1,7 @@
+configuration {
+    // app icons in the launcher (from .desktop files + icon theme)
+    show-icons: true;
+}
+
+// theme lives in rofi/themes/, matches the waybar colors
+@theme "waybar-match"
