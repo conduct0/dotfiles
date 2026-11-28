@@ -229,12 +229,14 @@ client.focused "#c6a0fa" "#c6a0fa" "#c6a0fa" "#c6a0fa"
 assign [app_id="org.mozilla.firefox"] 2
 assign [app_id="obsidian"] 3
 assign [app_id="thunar"] 4
+assign [app_id="thunderbird"] 5
 assign [app_id="Bitwarden"] 10
 
 exec swaymsg "workspace number 1; exec $term"
 exec firefox;
 exec obsidian;
 exec thunar;
+exec thunderbird;
 exec sh -lc "bitwarden";
 
 # capture all screens to clipboard    
