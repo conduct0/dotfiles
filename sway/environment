@@ -22,3 +22,6 @@ MOZ_ENABLE_WAYLAND=1
 QT_QPA_PLATFORM=wayland
 ELECTRON_OZONE_PLATFORM_HINT=auto
 AWT_TOOLKIT=MToolkit
+
+# Dark GTK theme for apps started by sway (zprofile only applies to shells)
+GTK_THEME=Adwaita:dark

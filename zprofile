@@ -6,7 +6,6 @@ fi # added by Nix installer
 
 # General
 export BACKGROUND_IMAGE="$HOME/Pictures/Fotots/Rollos/Rollo\ 59/R1-06710-0014.JPG"
-export GTK_THEME=Adwaita:dark 
 
 # Languages / sdk setup
 export GOPATH=$HOME/go

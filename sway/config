@@ -248,6 +248,10 @@ bindsym $mod+Shift+p exec grim -g "$(slurp)" - | wl-copy
 # Notification Daemon
 exec swaync
 
+# Dark mode: GTK3 theme + dark preference for GTK4/libadwaita apps and portals
+exec gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'
+exec gsettings set org.gnome.desktop.interface gtk-theme 'Adwaita-dark'
+
 # Network tray applet: disabled via autostart/nm-applet.desktop (Hidden=true),
 # replaced by the rofi menu (sway/scripts/wifi-menu.sh, waybar network click).
 # Fallback: delete that override, or uncomment this line.
