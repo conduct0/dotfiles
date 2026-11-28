@@ -14,6 +14,8 @@ waybar = "$XDG_CONFIG_HOME/waybar"
 zsh = "$XDG_CONFIG_HOME/zsh"
 # Override that disables the nm-applet tray icon (see sway/config)
 "autostart/nm-applet.desktop" = "$XDG_CONFIG_HOME/autostart/nm-applet.desktop"
+# Override that disables the blueman-applet tray icon (see sway/config)
+"autostart/blueman.desktop" = "$XDG_CONFIG_HOME/autostart/blueman.desktop"
 zprofile = "$HOME/.zprofile"
 zshenv = "$HOME/.zshenv"
 

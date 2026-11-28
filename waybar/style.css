@@ -91,6 +91,10 @@ tooltip label {
     animation-direction: alternate;
 }
 
+#bluetooth.connected {
+    color: #8be9fd;
+}
+
 #mode {
     background-color: #64727D;
     border-bottom: 3px solid #ffffff;
@@ -104,6 +108,7 @@ tooltip label {
 #temperature,
 #backlight,
 #network,
+#bluetooth,
 #pulseaudio,
 #custom-media,
 #tray,

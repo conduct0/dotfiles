@@ -1,0 +1,7 @@
+[Desktop Entry]
+# Disables the system blueman-applet autostart (replaced by the waybar bluetooth module).
+# To re-enable the tray applet, delete this file or set Hidden=false.
+Type=Application
+Name=Blueman Applet
+Exec=blueman-applet
+Hidden=true

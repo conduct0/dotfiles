@@ -253,6 +253,11 @@ exec swaync
 # Fallback: delete that override, or uncomment this line.
 # exec nm-applet --indicator
 
+# Bluetooth tray applet: disabled via autostart/blueman.desktop (Hidden=true),
+# replaced by the waybar bluetooth module. Also handles pairing PIN prompts.
+# Fallback: delete that override, or uncomment this line.
+# exec blueman-applet
+
 # Open the rofi network menu (Wi-Fi, VPN, Tailscale)
 bindsym $mod+n exec ~/.config/sway/scripts/wifi-menu.sh
 
