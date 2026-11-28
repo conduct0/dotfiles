@@ -98,6 +98,7 @@
             "critical": 15
         },
         "format": "{capacity}% {icon}",
+        "format-critical": "{capacity}% {icon}  PLUG IN",
         "format-charging": "{capacity}% \udb80\udc84 ",
         "format-plugged": "{capacity}% ",
         "format-alt": "{time} {icon}",

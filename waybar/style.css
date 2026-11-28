@@ -69,10 +69,23 @@ tooltip label {
     color: #7bb11a;
 }
 
+#battery.warning:not(.charging) {
+    color: #ffb86c;
+}
+
+@keyframes redpulse {
+    to {
+        background-color: #ff0000;
+    }
+}
+
 #battery.critical:not(.charging) {
+    background-color: #8b0000;
     color: white;
-    animation-name: blink;
-    animation-duration: 0.5s;
+    font-weight: bold;
+    border-radius: 6px;
+    animation-name: redpulse;
+    animation-duration: 0.8s;
     animation-timing-function: ease-in-out;
     animation-iteration-count: infinite;
     animation-direction: alternate;
