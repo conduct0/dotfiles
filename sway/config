@@ -248,6 +248,14 @@ bindsym $mod+Shift+p exec grim -g "$(slurp)" - | wl-copy
 # Notification Daemon
 exec swaync
 
+# Network tray applet: disabled via autostart/nm-applet.desktop (Hidden=true),
+# replaced by the rofi menu (sway/scripts/wifi-menu.sh, waybar network click).
+# Fallback: delete that override, or uncomment this line.
+# exec nm-applet --indicator
+
+# Open the rofi network menu (Wi-Fi, VPN, Tailscale)
+bindsym $mod+n exec ~/.config/sway/scripts/wifi-menu.sh
+
 # Low-battery alerts (notifications + swaynag)
 exec ~/.config/sway/scripts/battery-alert.sh
 

@@ -1,0 +1,7 @@
+[Desktop Entry]
+# Disables the system nm-applet autostart (replaced by sway/scripts/wifi-menu.sh).
+# To re-enable the tray applet, delete this file or set Hidden=false.
+Type=Application
+Name=Network
+Exec=nm-applet
+Hidden=true
