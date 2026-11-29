@@ -48,19 +48,14 @@ vim.g.netrw_sizestyle = "H"
 vim.opt.spelllang = "en_us"
 vim.opt.spell = true
 
--- VimTex and markdown should wrap text
-vim.g.vimtex_quickfix_autoclose_after_keystrokes = 2
-
-local group = vim.api.nvim_create_augroup("TexTWrapGroup", { clear = true })
-
-local setWrappedText = function()
-	vim.opt_local.wrap = true
-	vim.opt_local.linebreak = true
-end
-vim.api.nvim_create_autocmd("BufEnter", {
-	pattern = { "*.tex", "*.md" },
-	group = group,
-	callback = setWrappedText,
+vim.api.nvim_create_autocmd("FileType", {
+	pattern = { "markdown", "typst" },
+	group = vim.api.nvim_create_augroup("AutoWrapLines", { clear = true }),
+	callback = function()
+		vim.opt_local.wrap = true
+		vim.opt_local.linebreak = true
+		vim.opt_local.breakindent = true
+	end,
 })
 --
 -- [[ Highlight on yank ]]

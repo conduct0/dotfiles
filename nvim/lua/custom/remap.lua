@@ -55,21 +55,9 @@ vim.keymap.set("n", "<A-j>", "<cmd>cprev<CR>zz")
 vim.keymap.set("n", "<leader>k", "<cmd>lnext<CR>zz")
 vim.keymap.set("n", "<leader>j", "<cmd>lprev<CR>zz")
 
--- Markdown Setup
-local group = vim.api.nvim_create_augroup("Markdown setup", { clear = true })
-
-vim.api.nvim_create_autocmd("BufWinEnter", {
-	group = group,
-	callback = function()
-		local md = vim.bo.filetype == "markdown"
-		vim.opt_local.wrap = md
-		vim.opt_local.linebreak = md
-		vim.opt_local.breakindent = md
-	end,
-})
 vim.api.nvim_create_autocmd("FileType", {
 	pattern = { "markdown" },
-	group = group,
+	group = vim.api.nvim_create_augroup("markdownTodoBinding", { clear = true }),
 	callback = function()
 		local opts = { buffer = true, silent = true }
 
