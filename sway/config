@@ -30,6 +30,8 @@ set $rofi_cmd rofi \
 # executables from PATH.
 set $menu $rofi_cmd -show combi -modes combi -combi-modes "window,drun"
 
+focus_on_window_activation focus
+
 ### Output configuration
 #
 # Default wallpaper (more resolutions are available in /usr/share/backgrounds/sway/)
@@ -230,7 +232,7 @@ assign [app_id="org.mozilla.firefox"] 2
 assign [app_id="obsidian"] 3
 assign [app_id="thunar"] 4
 assign [app_id="thunderbird"] 5
-assign [app_id="Bitwarden"] 10
+assign [instance="bitwarden"] 10
 
 exec swaymsg "workspace number 1; exec $term"
 exec firefox;

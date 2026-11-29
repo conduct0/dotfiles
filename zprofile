@@ -1,9 +1,5 @@
 #!/usr/bin/env zsh
 
-if [ -e /home/pluto/.nix-profile/etc/profile.d/nix.sh ]; then
-    . /home/pluto/.nix-profile/etc/profile.d/nix.sh; 
-fi # added by Nix installer
-
 # General
 export BACKGROUND_IMAGE="$HOME/Pictures/Fotots/Rollos/Rollo\ 59/R1-06710-0014.JPG"
 
