@@ -1,5 +1,3 @@
-> This is no longer the main place for my dotfiles. I moved them to codeberg https://codeberg.org/conducto/dotfiles
-
 Here you find all my dotfiles.  I use [dotter](https://github.com/SuperCuber/dotter/tree/master) to handle the dotfiles.
 
 ## Setup
