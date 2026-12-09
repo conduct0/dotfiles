@@ -1,3 +1,5 @@
+> I am migrating so this repo is no longer maintained: see https://gitlab.com/conducto/dotfiles
+
 Here you find all my dotfiles.  I use [dotter](https://github.com/SuperCuber/dotter/tree/master) to handle the dotfiles.
 
 ## Setup
